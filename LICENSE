@@ -1,0 +1,21 @@
+Copyright (c) 2026 Abhishek Verma (vabhi4331)
+All Rights Reserved.
+
+This repository contains the original GitHub profile design, custom SVG card
+renderers, layout, configuration, branding, and personal visual assets of
+Abhishek Verma (https://github.com/vabhi4331).
+
+No permission is granted to copy, fork for reuse, modify, publish, distribute,
+sublicense, or sell any part of the original code, generated SVG artwork, or
+personal content in this repository for use on another profile, website, or
+project without prior written permission from the copyright holder.
+
+Note on third-party components:
+Third-party packages installed via npm (listed in package.json and
+package-lock.json), open-source fonts from @fontsource/* (SIL Open Font
+License), and icons from simple-icons (CC0 1.0 / respective brand terms) are
+NOT claimed by this notice and remain subject to their own respective licenses.
+
+GitHub viewing notice:
+Viewing and reading this repository on GitHub is permitted solely as governed
+by the GitHub Terms of Service.

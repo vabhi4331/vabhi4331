@@ -15,7 +15,6 @@ on:
       - 'profile/cards-renderers.mjs'
       - 'profile/theme.mjs'
       - 'profile/validate.mjs'
-      - 'profile/avatar*'
       - 'package.json'
       - 'package-lock.json'
       - '.github/workflows/profile-cards.yml'

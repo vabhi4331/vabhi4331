@@ -10,10 +10,15 @@ node_modules/
 *.token
 credentials.json
 
-# Local fetched data & caches
+# Local fetched data, source portrait photo & caches
 profile/data/
 profile/.local/
 profile/cache/
+profile/avatar.jpg
+profile/avatar.jpg.jpeg
+profile/avatar.jpeg
+profile/avatar.png
+profile/avatar.webp
 .cache/
 
 # Logs & OS artifacts

@@ -118,9 +118,35 @@ export async function renderAllCards() {
   for (const themeName of ['dark', 'light']) {
     const theme = THEMES[themeName];
     for (const spec of CARD_SPECS) {
-      const svg = await spec.render({ config, data, portraitGrid, theme });
       const fileName = `${spec.name}-${themeName}.svg`;
       const outPath = path.join(CARDS_DIR, fileName);
+
+      // Preserve existing rendered pixel-art portrait SVGs when the source photo
+      // is not stored in Git (e.g., in GitHub Actions).
+      if (spec.name === 'portrait' && !portraitGrid.sourcePath) {
+        try {
+          const existing = await fs.stat(outPath);
+          if (existing.isFile() && existing.size > 200) {
+            console.log(
+              `[render] Preserved existing ${fileName} (source photo not present in repo).`,
+            );
+            generated.push({
+              fileName,
+              outPath,
+              bytes: existing.size,
+              width: spec.width,
+              height: spec.height,
+              theme: themeName,
+              preserved: true,
+            });
+            continue;
+          }
+        } catch {
+          // Existing portrait not found; fall back to geometric grid below
+        }
+      }
+
+      const svg = await spec.render({ config, data, portraitGrid, theme });
       await fs.writeFile(outPath, svg, 'utf8');
       generated.push({
         fileName,
