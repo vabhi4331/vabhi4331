@@ -80,8 +80,8 @@
 | Type | Name | Link | Status |
 | :--- | :--- | :--- | :--- |
 | Project | **Rentora** | [rentora-eta.vercel.app](https://rentora-eta.vercel.app/) | Live |
-| Project | **Ramayan Roblox Game** | — | In Development |
-| Projects | **EVA · NEXUS · SmartAttend · Viva Mentor Agent · Sniper Showdown** | — | Links pending verification |
+| Project | **Ramayan Roblox Game** | — | In Dev |
+| Projects | **EVA · NEXUS · SmartAttend · Viva Mentor Agent · Sniper Showdown** | — | Pending |
 | Social | **GitHub** | [github.com/vabhi4331](https://github.com/vabhi4331) | Verified |
 
 <p>
@@ -104,4 +104,4 @@
 
 ---
 
-<sub>Self-contained animated SVG cards generated with Node.js ES modules (`sharp`, `simple-icons`, `subset-font`) and updated daily via [`.github/workflows/profile-cards.yml`](./.github/workflows/profile-cards.yml) using GitHub GraphQL API and `GITHUB_TOKEN`. No JavaScript inside SVGs; honors `prefers-reduced-motion`. Current local previews clearly display a **SAMPLE DATA** badge until the workflow runs with `GITHUB_TOKEN`.</sub>
+<sub>Self-contained animated SVG cards generated with Node.js ES modules (`sharp`, `simple-icons`, `subset-font`) and updated daily via [`.github/workflows/profile-cards.yml`](./.github/workflows/profile-cards.yml) using GitHub GraphQL API and `GITHUB_TOKEN`. No JavaScript inside SVGs; honors `prefers-reduced-motion`. Live stats refresh automatically each day (local runs without a token clearly display a **SAMPLE DATA** badge).</sub>

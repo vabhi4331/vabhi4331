@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="268" viewBox="0 0 840 268" fill="none" role="img" aria-labelledby="about-light-title about-light-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="282" viewBox="0 0 840 282" fill="none" role="img" aria-labelledby="about-light-title about-light-desc">
   <title id="about-light-title">About Abhishek Verma — Git log timeline</title>
   <desc id="about-light-desc">I build AI assistants, web applications, and Roblox games. My goal is to develop innovative technology and establish my own gaming company.</desc>
   <defs>
@@ -14,7 +14,7 @@
       <stop offset="100%" stop-color="#0891b2" stop-opacity="0.08" />
     </linearGradient>
     <clipPath id="about-light-card-clip">
-      <rect x="1" y="1" width="838" height="266" rx="15" />
+      <rect x="1" y="1" width="838" height="280" rx="15" />
     </clipPath>
     
   </defs>
@@ -69,15 +69,15 @@
       }
     }
   </style>
-  <rect x="0.75" y="0.75" width="838.5" height="266.5" rx="16" fill="#ffffff" stroke="#d6d0ea" stroke-width="1.5" />
+  <rect x="0.75" y="0.75" width="838.5" height="280.5" rx="16" fill="#ffffff" stroke="#d6d0ea" stroke-width="1.5" />
   <g clip-path="url(#about-light-card-clip)">
-    <rect x="1" y="1" width="838" height="266" fill="url(#about-light-bg-glow)" />
+    <rect x="1" y="1" width="838" height="280" fill="url(#about-light-bg-glow)" />
     
     
     <pattern id="about-light-grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#eae6f5" stroke-width="1" />
     </pattern>
-    <rect x="1" y="1" width="838" height="266" rx="15" fill="url(#about-light-grid)" opacity="0.35" />
+    <rect x="1" y="1" width="838" height="280" rx="15" fill="url(#about-light-grid)" opacity="0.35" />
     <rect x="18" y="16" width="804" height="32" rx="8" fill="#f1effa" stroke="#d6d0ea" stroke-width="1" />
     <circle cx="34" cy="32" r="4" fill="#7c3aed" />
     <circle cx="48" cy="32" r="4" fill="#4f46e5" />
@@ -95,7 +95,7 @@
         <text x="86" y="74" class="mono" font-size="11.5" font-weight="600" fill="#6d28d9">a7f3c9d</text>
         <text x="150" y="74" class="mono" font-size="10.5" font-weight="600" fill="#0e7490">(HEAD -&gt; main, origin/main)</text>
         <text x="326" y="74" class="mono" font-size="11.5" font-weight="600" fill="#0891b2">feat(build):</text>
-        <text x="419.2" y="74" class="sans" font-size="12.5" font-weight="500" fill="#0d0b18">AI assistants, web applications, and Roblox games</text>
+        <text x="419.2" y="74" class="sans" font-size="12" font-weight="500" fill="#0d0b18">AI assistants, web applications, and Roblox games</text>
         <text x="812" y="74" text-anchor="end" class="mono" font-size="9.5" font-weight="400" fill="#5f597d">current focus</text>
       </g>
       <g class="reveal" style="animation-delay:0.18s">
@@ -104,7 +104,7 @@
         <text x="86" y="112" class="mono" font-size="11.5" font-weight="600" fill="#6d28d9">5e2b84a</text>
         <text x="150" y="112" class="mono" font-size="10.5" font-weight="600" fill="#b45309">(tag: vision)</text>
         <text x="248" y="112" class="mono" font-size="11.5" font-weight="600" fill="#6d28d9">goal(studio):</text>
-        <text x="348.3" y="112" class="sans" font-size="12.5" font-weight="500" fill="#0d0b18">Develop innovative tech &amp; found my own gaming company</text>
+        <text x="348.3" y="112" class="sans" font-size="12" font-weight="500" fill="#0d0b18">Develop innovative tech &amp; found my own gaming company</text>
         <text x="812" y="112" text-anchor="end" class="mono" font-size="9.5" font-weight="400" fill="#5f597d">long-term mission</text>
       </g>
       <g class="reveal" style="animation-delay:0.28s">
@@ -113,7 +113,7 @@
         <text x="86" y="150" class="mono" font-size="11.5" font-weight="600" fill="#6d28d9">3c91d0e</text>
         
         <text x="150" y="150" class="mono" font-size="11.5" font-weight="600" fill="#4f46e5">role(profile):</text>
-        <text x="257.4" y="150" class="sans" font-size="12.5" font-weight="500" fill="#0d0b18">CS Engineering Student | AI Developer | Game Developer</text>
+        <text x="257.4" y="150" class="sans" font-size="12" font-weight="500" fill="#0d0b18">CS Engineering Student | AI Developer | Game Developer</text>
         <text x="812" y="150" text-anchor="end" class="mono" font-size="9.5" font-weight="400" fill="#5f597d">Abhishek Verma</text>
       </g>
       <g class="reveal" style="animation-delay:0.38s">
@@ -122,14 +122,15 @@
         <text x="86" y="188" class="mono" font-size="11.5" font-weight="600" fill="#6d28d9">1b04f22</text>
         
         <text x="150" y="188" class="mono" font-size="11.5" font-weight="600" fill="#7c3aed">init(origin):</text>
-        <text x="250.3" y="188" class="sans" font-size="12.5" font-weight="500" fill="#0d0b18">Based in Maharashtra, India</text>
+        <text x="250.3" y="188" class="sans" font-size="12" font-weight="500" fill="#0d0b18">Based in Maharashtra, India</text>
         <text x="812" y="188" text-anchor="end" class="mono" font-size="9.5" font-weight="400" fill="#5f597d">IST (UTC+05:30)</text>
       </g>
 
     <g class="reveal" style="animation-delay:0.48s">
-      <rect x="24" y="216" width="792" height="36" rx="8" fill="#f1effa" stroke="#d6d0ea" stroke-width="1" />
-      <rect x="24" y="216" width="3.5" height="36" rx="1.75" fill="url(#about-light-accent)" />
-      <text x="40" y="238" class="sans" font-size="12.2" font-weight="500" fill="#3f395c">I build AI assistants, web applications, and Roblox games. My goal is to develop innovative technology and establish my own gaming company.</text>
+      <rect x="24" y="216" width="792" height="50" rx="8" fill="#f1effa" stroke="#d6d0ea" stroke-width="1" />
+      <rect x="24" y="216" width="3.5" height="50" rx="1.75" fill="url(#about-light-accent)" />
+      <text x="40" y="236" class="sans" font-size="12" font-weight="500" fill="#3f395c">I build AI assistants, web applications, and Roblox games. My goal is to</text>
+      <text x="40" y="254" class="sans" font-size="12" font-weight="500" fill="#3f395c">develop innovative technology and establish my own gaming company.</text>
     </g>
     <rect x="1" y="1" width="838" height="3" fill="url(#about-light-accent)" class="accent-sweep" />
   </g>

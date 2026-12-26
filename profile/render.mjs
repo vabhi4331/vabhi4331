@@ -24,7 +24,7 @@ export const CARDS_DIR = path.join(ROOT_DIR, 'profile', 'cards');
 export const CARD_SPECS = [
   { name: 'portrait', width: 260, height: 260, render: renderPortraitCard },
   { name: 'header', width: 580, height: 260, render: renderHeaderCard },
-  { name: 'about', width: 840, height: 268, render: renderAboutCard },
+  { name: 'about', width: 840, height: 282, render: renderAboutCard },
   { name: 'tech-stack', width: 840, height: 334, render: renderTechStackCard },
   { name: 'stats', width: 840, height: 252, render: renderStatsCard },
   { name: 'languages', width: 840, height: 258, render: renderLanguagesCard },

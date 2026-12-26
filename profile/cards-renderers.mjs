@@ -306,12 +306,12 @@ export async function renderHeaderCard({ config, data, theme }) {
 }
 
 // ---------------------------------------------------------------------------
-// 3. GIT LOG ABOUT SECTION (840 x 268)
+// 3. GIT LOG ABOUT SECTION (840 x 282)
 // ---------------------------------------------------------------------------
 export async function renderAboutCard({ config, theme }) {
   const idPrefix = `about-${theme.name}`;
   const w = 840;
-  const h = 268;
+  const h = 282;
   const t = theme;
   const commits = config.aboutLog ?? [];
 
@@ -350,7 +350,7 @@ export async function renderAboutCard({ config, theme }) {
         <text x="86" y="${y}" class="mono" font-size="11.5" font-weight="600" fill="${t.purpleBright}">${escapeXml(c.hash)}</text>
         ${refChip}
         <text x="${msgX}" y="${y}" class="mono" font-size="11.5" font-weight="600" fill="${nodeColor}">${escapeXml(typeLabel)}</text>
-        <text x="${msgX + typeLabel.length * 7.1 + 8}" y="${y}" class="sans" font-size="12.5" font-weight="500" fill="${t.textPrimary}">${escapeXml(c.message)}</text>
+        <text x="${msgX + typeLabel.length * 7.1 + 8}" y="${y}" class="sans" font-size="12" font-weight="500" fill="${t.textPrimary}">${escapeXml(c.message)}</text>
         <text x="${w - 28}" y="${y}" text-anchor="end" class="mono" font-size="9.5" font-weight="400" fill="${t.textMuted}">${escapeXml(c.meta)}</text>
       </g>`;
   });
@@ -373,9 +373,30 @@ export async function renderAboutCard({ config, theme }) {
     ${commitRows.join('')}
 
     <g class="reveal" style="animation-delay:0.48s">
-      <rect x="24" y="216" width="${w - 48}" height="36" rx="8" fill="${t.bgTile}" stroke="${t.border}" stroke-width="1" />
-      <rect x="24" y="216" width="3.5" height="36" rx="1.75" fill="url(#${idPrefix}-accent)" />
-      <text x="40" y="238" class="sans" font-size="12.2" font-weight="500" fill="${t.textSecondary}">${escapeXml(config.profile.about)}</text>
+      <rect x="24" y="216" width="${w - 48}" height="50" rx="8" fill="${t.bgTile}" stroke="${t.border}" stroke-width="1" />
+      <rect x="24" y="216" width="3.5" height="50" rx="1.75" fill="url(#${idPrefix}-accent)" />
+      ${(() => {
+        const words = String(config.profile.about ?? '').split(/\s+/).filter(Boolean);
+        const lines = [];
+        let cur = '';
+        for (const word of words) {
+          const next = cur ? `${cur} ${word}` : word;
+          if (next.length > 74 && cur) {
+            lines.push(cur);
+            cur = word;
+          } else {
+            cur = next;
+          }
+        }
+        if (cur) lines.push(cur);
+        const line1 = lines[0] ?? '';
+        const line2 = lines.slice(1).join(' ');
+        if (!line2) {
+          return `<text x="40" y="245" class="sans" font-size="12.2" font-weight="500" fill="${t.textSecondary}">${escapeXml(line1)}</text>`;
+        }
+        return `<text x="40" y="236" class="sans" font-size="12" font-weight="500" fill="${t.textSecondary}">${escapeXml(line1)}</text>
+      <text x="40" y="254" class="sans" font-size="12" font-weight="500" fill="${t.textSecondary}">${escapeXml(line2)}</text>`;
+      })()}
     </g>`;
 
   return wrapSvgDocument({
