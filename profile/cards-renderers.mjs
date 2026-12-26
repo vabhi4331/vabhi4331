@@ -1128,16 +1128,21 @@ export async function renderSocialsCard({ config, theme }) {
       .slice(0, 6)
       .map((s, idx) => {
         const x = 24 + idx * (tileW + gap);
-        const accent = idx % 2 === 0 ? t.purpleBright : t.cyanBright;
+        const isCyan = idx % 2 === 0;
+        const accent = isCyan ? t.cyan : t.purple;
+        const accentBright = isCyan ? t.cyanBright : t.purpleBright;
+        const accentSoft = isCyan ? t.cyanSoft : t.purpleSoft;
         const iconPath = getIconPath(s.slug);
         return `
           <g class="reveal" style="animation-delay:${(0.06 + idx * 0.06).toFixed(2)}s">
-            <rect x="${x}" y="54" width="${tileW}" height="64" rx="10" fill="${t.bgTile}" stroke="${t.borderStrong}" stroke-width="1.2" />
-            <g transform="translate(${x + 12}, 70) scale(0.85)">
-              <path d="${iconPath}" fill="${accent}" />
+            <rect x="${x}" y="54" width="${tileW}" height="66" rx="10" fill="${t.bgTile}" stroke="${accent}" stroke-width="1.2" stroke-opacity="0.65" />
+            <rect x="${x + 12}" y="54" width="${tileW - 24}" height="2.6" rx="1.3" fill="${accent}" opacity="0.9" />
+            <rect x="${x + 12}" y="71" width="32" height="32" rx="8" fill="${accentSoft}" stroke="${accent}" stroke-width="0.9" stroke-opacity="0.45" />
+            <g transform="translate(${x + 19}, 78) scale(0.75)">
+              <path d="${iconPath}" fill="${accentBright}" />
             </g>
-            <text x="${x + 40}" y="82" class="sans" font-size="13" font-weight="700" fill="${t.textPrimary}">${escapeXml(s.label)}</text>
-            <text x="${x + 40}" y="100" class="mono" font-size="9.5" fill="${t.textMuted}">${escapeXml(s.handle ?? 'connected')}</text>
+            <text x="${x + 52}" y="84" class="sans" font-size="13.5" font-weight="700" fill="${t.textPrimary}">${escapeXml(s.label)}</text>
+            <text x="${x + 52}" y="100" class="mono" font-size="9" font-weight="600" fill="${accentBright}">${escapeXml(s.handle ?? 'connected')}</text>
           </g>`;
       })
       .join('');

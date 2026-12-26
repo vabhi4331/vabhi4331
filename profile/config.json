@@ -156,10 +156,26 @@
     {
       "id": "linkedin",
       "label": "LinkedIn",
-      "handle": null,
-      "url": null,
+      "handle": "Abhishek Verma",
+      "url": "https://www.linkedin.com/in/abhishek-verma-0b6890331/",
       "slug": "linkedin",
-      "verified": false
+      "verified": true
+    },
+    {
+      "id": "roblox",
+      "label": "Roblox",
+      "handle": "View Profile",
+      "url": "https://www.roblox.com/share?code=ff11a2197e2cb94698c3abb301130178&type=Profile&source=ProfileShare&stamp=1798308864455",
+      "slug": "roblox",
+      "verified": true
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@abhi__verma_09_",
+      "url": "https://www.instagram.com/abhi__verma_09_/",
+      "slug": "instagram",
+      "verified": true
     },
     {
       "id": "x",
@@ -167,22 +183,6 @@
       "handle": null,
       "url": null,
       "slug": "x",
-      "verified": false
-    },
-    {
-      "id": "roblox",
-      "label": "Roblox",
-      "handle": null,
-      "url": null,
-      "slug": "roblox",
-      "verified": false
-    },
-    {
-      "id": "instagram",
-      "label": "Instagram",
-      "handle": null,
-      "url": null,
-      "slug": "instagram",
       "verified": false
     },
     {

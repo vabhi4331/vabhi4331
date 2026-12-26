@@ -46,6 +46,9 @@ function buildPreviewHtml() {
             .join('\n          ')}
           <div class="verified-links">
             <a href="https://github.com/vabhi4331" target="_blank" rel="noopener noreferrer">GitHub · @vabhi4331 ↗</a>
+            <a href="https://www.linkedin.com/in/abhishek-verma-0b6890331/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://www.instagram.com/abhi__verma_09_/" target="_blank" rel="noopener noreferrer">Instagram · @abhi__verma_09_ ↗</a>
+            <a href="https://www.roblox.com/share?code=ff11a2197e2cb94698c3abb301130178&type=Profile&source=ProfileShare&stamp=1798308864455" target="_blank" rel="noopener noreferrer">Roblox Profile ↗</a>
             <a href="https://rentora-eta.vercel.app/" target="_blank" rel="noopener noreferrer">Rentora Live App ↗</a>
           </div>
         </div>
