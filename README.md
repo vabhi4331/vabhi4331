@@ -86,12 +86,13 @@
 | Social | **LinkedIn** | [linkedin.com/in/abhishek-verma-0b6890331](https://www.linkedin.com/in/abhishek-verma-0b6890331/) | Verified |
 | Social | **Instagram** | [@abhi__verma_09_](https://www.instagram.com/abhi__verma_09_/) | Verified |
 | Social | **Roblox** | [Roblox Profile](https://www.roblox.com/share?code=ff11a2197e2cb94698c3abb301130178&type=Profile&source=ProfileShare&stamp=1798308864455) | Verified |
+| Social | **Email** | [vabhi4331@gmail.com](mailto:vabhi4331@gmail.com) | Verified |
 
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/socials-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/socials-light.svg" />
-    <img alt="Social links card displaying verified GitHub, LinkedIn, Roblox, and Instagram profiles for Abhishek Verma" src="./profile/cards/socials-dark.svg" width="840" />
+    <img alt="Social links card displaying verified GitHub, LinkedIn, Roblox, Instagram, and Email links for Abhishek Verma" src="./profile/cards/socials-dark.svg" width="840" />
   </picture>
 </p>
 

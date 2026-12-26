@@ -188,10 +188,10 @@
     {
       "id": "email",
       "label": "Email",
-      "handle": null,
-      "url": null,
+      "handle": "vabhi4331@gmail.com",
+      "url": "mailto:vabhi4331@gmail.com",
       "slug": "gmail",
-      "verified": false
+      "verified": true
     }
   ]
 }

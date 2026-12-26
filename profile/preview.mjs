@@ -49,6 +49,7 @@ function buildPreviewHtml() {
             <a href="https://www.linkedin.com/in/abhishek-verma-0b6890331/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
             <a href="https://www.instagram.com/abhi__verma_09_/" target="_blank" rel="noopener noreferrer">Instagram · @abhi__verma_09_ ↗</a>
             <a href="https://www.roblox.com/share?code=ff11a2197e2cb94698c3abb301130178&type=Profile&source=ProfileShare&stamp=1798308864455" target="_blank" rel="noopener noreferrer">Roblox Profile ↗</a>
+            <a href="mailto:vabhi4331@gmail.com">Email · vabhi4331@gmail.com</a>
             <a href="https://rentora-eta.vercel.app/" target="_blank" rel="noopener noreferrer">Rentora Live App ↗</a>
           </div>
         </div>

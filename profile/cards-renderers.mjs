@@ -1124,6 +1124,7 @@ export async function renderSocialsCard({ config, theme }) {
     const gap = 12;
     const cols = Math.min(verified.length, 6);
     const tileW = Math.floor((w - 48 - gap * (cols - 1)) / cols);
+    const isCompact = cols >= 5;
     content = verified
       .slice(0, 6)
       .map((s, idx) => {
@@ -1133,6 +1134,19 @@ export async function renderSocialsCard({ config, theme }) {
         const accentBright = isCyan ? t.cyanBright : t.purpleBright;
         const accentSoft = isCyan ? t.cyanSoft : t.purpleSoft;
         const iconPath = getIconPath(s.slug);
+        if (isCompact) {
+          return `
+          <g class="reveal" style="animation-delay:${(0.06 + idx * 0.06).toFixed(2)}s">
+            <rect x="${x}" y="54" width="${tileW}" height="68" rx="10" fill="${t.bgTile}" stroke="${accent}" stroke-width="1.2" stroke-opacity="0.65" />
+            <rect x="${x + 12}" y="54" width="${tileW - 24}" height="2.6" rx="1.3" fill="${accent}" opacity="0.9" />
+            <rect x="${x + 10}" y="65" width="26" height="26" rx="7" fill="${accentSoft}" stroke="${accent}" stroke-width="0.9" stroke-opacity="0.45" />
+            <g transform="translate(${x + 15.5}, 70.5) scale(0.625)">
+              <path d="${iconPath}" fill="${accentBright}" />
+            </g>
+            <text x="${x + 43}" y="82.5" class="sans" font-size="13" font-weight="700" fill="${t.textPrimary}">${escapeXml(s.label)}</text>
+            <text x="${x + 11}" y="109" class="mono" font-size="8.6" font-weight="600" fill="${accentBright}">${escapeXml(s.handle ?? 'connected')}</text>
+          </g>`;
+        }
         return `
           <g class="reveal" style="animation-delay:${(0.06 + idx * 0.06).toFixed(2)}s">
             <rect x="${x}" y="54" width="${tileW}" height="66" rx="10" fill="${t.bgTile}" stroke="${accent}" stroke-width="1.2" stroke-opacity="0.65" />
