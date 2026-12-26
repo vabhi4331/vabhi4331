@@ -1,0 +1,197 @@
+{
+  "github": {
+    "username": "vabhi4331",
+    "timezone": "Asia/Kolkata"
+  },
+  "profile": {
+    "name": "Abhishek Verma",
+    "headerName": "ABHI",
+    "role": "Computer Science Engineering Student | AI Developer | Game Developer",
+    "location": "Maharashtra, India",
+    "about": "I build AI assistants, web applications, and Roblox games. My goal is to develop innovative technology and establish my own gaming company.",
+    "avatarCandidates": [
+      "profile/avatar.jpg",
+      "profile/avatar.jpg.jpeg",
+      "profile/avatar.jpeg",
+      "profile/avatar.png",
+      "profile/avatar.webp"
+    ],
+    "avatar": {
+      "gridSize": 32,
+      "crop": {
+        "x": 0.12,
+        "y": 0.21,
+        "width": 0.80,
+        "height": 0.70
+      }
+    }
+  },
+  "aboutLog": [
+    {
+      "hash": "a7f3c9d",
+      "ref": "HEAD -> main, origin/main",
+      "type": "feat",
+      "scope": "build",
+      "message": "AI assistants, web applications, and Roblox games",
+      "meta": "current focus"
+    },
+    {
+      "hash": "5e2b84a",
+      "ref": "tag: vision",
+      "type": "goal",
+      "scope": "studio",
+      "message": "Develop innovative tech & found my own gaming company",
+      "meta": "long-term mission"
+    },
+    {
+      "hash": "3c91d0e",
+      "ref": "",
+      "type": "role",
+      "scope": "profile",
+      "message": "CS Engineering Student | AI Developer | Game Developer",
+      "meta": "Abhishek Verma"
+    },
+    {
+      "hash": "1b04f22",
+      "ref": "",
+      "type": "init",
+      "scope": "origin",
+      "message": "Based in Maharashtra, India",
+      "meta": "IST (UTC+05:30)"
+    }
+  ],
+  "techStack": [
+    { "name": "Python", "category": "LANG", "slug": "python", "accent": "purple" },
+    { "name": "C++", "category": "LANG", "slug": "cplusplus", "accent": "cyan" },
+    { "name": "JavaScript", "category": "LANG", "slug": "javascript", "accent": "purple" },
+    { "name": "TypeScript", "category": "LANG", "slug": "typescript", "accent": "cyan" },
+    { "name": "React", "category": "WEB", "slug": "react", "accent": "cyan" },
+    { "name": "Node.js", "category": "BACKEND", "slug": "nodedotjs", "accent": "purple" },
+    { "name": "HTML", "category": "WEB", "slug": "html5", "accent": "purple" },
+    { "name": "CSS", "category": "WEB", "slug": "css", "accent": "cyan" },
+    { "name": "Supabase", "category": "CLOUD", "slug": "supabase", "accent": "cyan" },
+    { "name": "Git", "category": "VCS", "slug": "git", "accent": "purple" },
+    { "name": "GitHub", "category": "VCS", "slug": "github", "accent": "cyan" },
+    { "name": "Vercel", "category": "DEPLOY", "slug": "vercel", "accent": "purple" },
+    { "name": "Ollama", "category": "AI", "slug": "ollama", "accent": "purple" },
+    { "name": "Roblox Studio", "category": "GAME", "slug": "robloxstudio", "accent": "cyan" },
+    { "name": "Lua", "category": "GAME", "slug": "lua", "accent": "purple" },
+    { "name": "Docker", "category": "DEVOPS", "slug": "docker", "accent": "cyan" }
+  ],
+  "projects": [
+    {
+      "name": "EVA",
+      "category": "AI",
+      "status": "PROJECT",
+      "summary": "Featured project by Abhishek Verma",
+      "url": null,
+      "repoName": null,
+      "verified": false
+    },
+    {
+      "name": "NEXUS",
+      "category": "SYSTEM",
+      "status": "PROJECT",
+      "summary": "Featured project by Abhishek Verma",
+      "url": null,
+      "repoName": null,
+      "verified": false
+    },
+    {
+      "name": "SmartAttend",
+      "category": "APP",
+      "status": "PROJECT",
+      "summary": "Featured project by Abhishek Verma",
+      "url": null,
+      "repoName": null,
+      "verified": false
+    },
+    {
+      "name": "Rentora",
+      "category": "WEB",
+      "status": "LIVE",
+      "summary": "Verified live deployment",
+      "url": "https://rentora-eta.vercel.app/",
+      "displayUrl": "rentora-eta.vercel.app",
+      "repoName": null,
+      "verified": true
+    },
+    {
+      "name": "Viva Mentor Agent",
+      "category": "AI",
+      "status": "PROJECT",
+      "summary": "Featured project by Abhishek Verma",
+      "url": null,
+      "repoName": null,
+      "verified": false
+    },
+    {
+      "name": "Sniper Showdown",
+      "category": "GAME",
+      "status": "PROJECT",
+      "summary": "Featured project by Abhishek Verma",
+      "url": null,
+      "repoName": null,
+      "verified": false
+    },
+    {
+      "name": "Ramayan Roblox Game",
+      "category": "ROBLOX",
+      "status": "IN DEV",
+      "summary": "In active development",
+      "url": null,
+      "repoName": null,
+      "verified": false
+    }
+  ],
+  "socials": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@vabhi4331",
+      "url": "https://github.com/vabhi4331",
+      "slug": "github",
+      "verified": true
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": null,
+      "url": null,
+      "slug": "linkedin",
+      "verified": false
+    },
+    {
+      "id": "x",
+      "label": "X",
+      "handle": null,
+      "url": null,
+      "slug": "x",
+      "verified": false
+    },
+    {
+      "id": "roblox",
+      "label": "Roblox",
+      "handle": null,
+      "url": null,
+      "slug": "roblox",
+      "verified": false
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": null,
+      "url": null,
+      "slug": "instagram",
+      "verified": false
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": null,
+      "url": null,
+      "slug": "gmail",
+      "verified": false
+    }
+  ]
+}

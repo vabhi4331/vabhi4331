@@ -1,0 +1,26 @@
+{
+  "name": "vabhi4331-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated GitHub profile README generator with self-contained theme-aware SVG cards",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "validate": "node profile/validate.mjs",
+    "preview": "node profile/preview.mjs",
+    "test": "node --test profile/test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "6.0.0",
+    "@fontsource/orbitron": "6.0.0",
+    "@fontsource/space-grotesk": "6.0.0",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

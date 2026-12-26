@@ -1,0 +1,72 @@
+name: Update Profile Cards
+
+on:
+  schedule:
+    # Daily at 00:00 UTC (05:30 IST)
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'profile/config.json'
+      - 'profile/fetch.mjs'
+      - 'profile/render.mjs'
+      - 'profile/cards-renderers.mjs'
+      - 'profile/theme.mjs'
+      - 'profile/validate.mjs'
+      - 'profile/avatar*'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/profile-cards.yml'
+
+# Least-privilege default; write access is scoped strictly to the commit job below.
+permissions: {}
+
+concurrency:
+  group: profile-cards-update
+  cancel-in-progress: false
+
+jobs:
+  update-cards:
+    name: Fetch stats, render & commit SVG cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch GitHub statistics via GraphQL
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node profile/fetch.mjs --strict
+
+      - name: Render animated SVG cards
+        run: node profile/render.mjs
+
+      - name: Validate generated SVG cards
+        run: node profile/validate.mjs
+
+      - name: Commit updated cards if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/cards/
+          if git diff --cached --quiet; then
+            echo "No SVG card changes detected."
+          else
+            git commit -m "chore(profile): update animated SVG cards [skip ci]"
+            git push
+          fi

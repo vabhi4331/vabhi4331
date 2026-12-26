@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.token
+credentials.json
+
+# Local fetched data & caches
+profile/data/
+profile/.local/
+profile/cache/
+.cache/
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
