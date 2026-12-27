@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="194" viewBox="0 0 840 194" fill="none" role="img" aria-labelledby="streak-dark-title streak-dark-desc">
   <title id="streak-dark-title">Contribution streak for @vabhi4331</title>
-  <desc id="streak-dark-desc">Current streak 2 days, longest streak 2 days, 69 total contributions.</desc>
+  <desc id="streak-dark-desc">Current streak 3 days, longest streak 3 days, 70 total contributions.</desc>
   <defs>
     <linearGradient id="streak-dark-accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#a855f7" />
@@ -101,23 +101,23 @@
 
     <g class="reveal" style="animation-delay:0.06s" text-anchor="middle">
       <text x="144" y="84" class="mono" font-size="10" font-weight="600" fill="#837da8" letter-spacing="1">TOTAL CONTRIBUTIONS</text>
-      <text x="144" y="128" class="sans" font-size="40" font-weight="700" fill="#c084fc">69</text>
-      <text x="144" y="152" class="mono" font-size="10" fill="#b4afd4">Dec 21, 2025 – Present</text>
-      <text x="144" y="169" class="mono" font-size="9.5" fill="#837da8">20 / 371 active days</text>
+      <text x="144" y="128" class="sans" font-size="40" font-weight="700" fill="#c084fc">70</text>
+      <text x="144" y="152" class="mono" font-size="10" fill="#b4afd4">Dec 28, 2025 – Present</text>
+      <text x="144" y="169" class="mono" font-size="9.5" fill="#837da8">21 / 365 active days</text>
     </g>
 
     <g class="reveal" style="animation-delay:0.14s" text-anchor="middle">
       <circle cx="420" cy="108" r="46" fill="#121024" stroke="#17142e" stroke-width="6" />
       <circle cx="420" cy="108" r="46" fill="none" stroke="url(#streak-dark-accent)" stroke-width="6" stroke-linecap="round" transform="rotate(-90 420 108)" class="ring-progress" />
-      <text x="420" y="118" class="sans" font-size="34" font-weight="700" fill="#67e8f9">2</text>
+      <text x="420" y="118" class="sans" font-size="34" font-weight="700" fill="#67e8f9">3</text>
       <text x="420" y="133" class="mono" font-size="9" font-weight="600" fill="#837da8" letter-spacing="1.2">DAYS</text>
-      <text x="420" y="172" class="mono" font-size="10" font-weight="600" fill="#f2f5ff">CURRENT · Dec 25 – Dec 26</text>
+      <text x="420" y="172" class="mono" font-size="10" font-weight="600" fill="#f2f5ff">CURRENT · Dec 25 – Dec 27</text>
     </g>
 
     <g class="reveal" style="animation-delay:0.22s" text-anchor="middle">
       <text x="698" y="84" class="mono" font-size="10" font-weight="600" fill="#837da8" letter-spacing="1">LONGEST STREAK</text>
-      <text x="698" y="128" class="sans" font-size="40" font-weight="700" fill="#f2f5ff">2</text>
-      <text x="698" y="152" class="mono" font-size="10" fill="#b4afd4">Feb 2 – Feb 3</text>
+      <text x="698" y="128" class="sans" font-size="40" font-weight="700" fill="#f2f5ff">3</text>
+      <text x="698" y="152" class="mono" font-size="10" fill="#b4afd4">Dec 25 – Dec 27</text>
       <text x="698" y="169" class="mono" font-size="9.5" fill="#67e8f9">Best day: 11 (Feb 2, 2026)</text>
     </g>
     <rect x="1" y="1" width="838" height="3" fill="url(#streak-dark-accent)" class="accent-sweep" />

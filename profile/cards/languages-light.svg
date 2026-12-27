@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="258" viewBox="0 0 840 258" fill="none" role="img" aria-labelledby="langs-light-title langs-light-desc">
   <title id="langs-light-title">Language distribution for Abhishek Verma</title>
-  <desc id="langs-light-desc">JavaScript 92.9%, HTML 5.7%, Python 1.4%</desc>
+  <desc id="langs-light-desc">JavaScript 93.1%, HTML 5.5%, Python 1.4%</desc>
   <defs>
     <linearGradient id="langs-light-accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#7c3aed" />
@@ -91,24 +91,24 @@
     </g>
     <rect x="24" y="58" width="792" height="18" rx="9" fill="#e9e6f6" />
     <g clip-path="url(#langs-light-bar-clip)">
-      <rect x="24.0" y="58" width="735.8" height="18" fill="#7c3aed" class="accent-sweep" style="animation-delay:0.00s" /><rect x="759.8" y="58" width="45.1" height="18" fill="#0891b2" class="accent-sweep" style="animation-delay:0.08s" /><rect x="804.9" y="58" width="11.1" height="18" fill="#4f46e5" class="accent-sweep" style="animation-delay:0.16s" />
+      <rect x="24.0" y="58" width="737.4" height="18" fill="#7c3aed" class="accent-sweep" style="animation-delay:0.00s" /><rect x="761.4" y="58" width="43.6" height="18" fill="#0891b2" class="accent-sweep" style="animation-delay:0.08s" /><rect x="804.9" y="58" width="11.1" height="18" fill="#4f46e5" class="accent-sweep" style="animation-delay:0.16s" />
     </g>
     
           <g class="reveal" style="animation-delay:0.10s">
             <circle cx="29" cy="100" r="4.5" fill="#7c3aed" />
             <text x="41" y="104" class="sans" font-size="13" font-weight="700" fill="#0d0b18">JavaScript</text>
-            <text x="344" y="104" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#5f597d">110.9 KB</text>
-            <text x="402" y="104" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#7c3aed">92.9%</text>
+            <text x="344" y="104" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#5f597d">114.6 KB</text>
+            <text x="402" y="104" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#7c3aed">93.1%</text>
             <rect x="24" y="112" width="376" height="6" rx="3" fill="#e9e6f6" />
-            <rect x="24" y="112" width="349.3" height="6" rx="3" fill="#7c3aed" class="bar-fill accent-sweep" style="animation-delay:0.18s" />
+            <rect x="24" y="112" width="350.1" height="6" rx="3" fill="#7c3aed" class="bar-fill accent-sweep" style="animation-delay:0.18s" />
           </g>
           <g class="reveal" style="animation-delay:0.16s">
             <circle cx="443" cy="100" r="4.5" fill="#0891b2" />
             <text x="455" y="104" class="sans" font-size="13" font-weight="700" fill="#0d0b18">HTML</text>
             <text x="758" y="104" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#5f597d">6.8 KB</text>
-            <text x="816" y="104" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#0891b2">5.7%</text>
+            <text x="816" y="104" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#0891b2">5.5%</text>
             <rect x="438" y="112" width="376" height="6" rx="3" fill="#e9e6f6" />
-            <rect x="438" y="112" width="21.4" height="6" rx="3" fill="#0891b2" class="bar-fill accent-sweep" style="animation-delay:0.24s" />
+            <rect x="438" y="112" width="20.7" height="6" rx="3" fill="#0891b2" class="bar-fill accent-sweep" style="animation-delay:0.24s" />
           </g>
           <g class="reveal" style="animation-delay:0.22s">
             <circle cx="29" cy="134" r="4.5" fill="#4f46e5" />
