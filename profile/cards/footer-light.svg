@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="134" viewBox="0 0 840 134" fill="none" role="img" aria-labelledby="footer-light-title footer-light-desc">
   <title id="footer-light-title">Terminal footer for Abhishek Verma</title>
-  <desc id="footer-light-desc">Terminal status footer: → Thanks for visiting — star a repo or say hi on GitHub. (LIVE · 2026-12-27).</desc>
+  <desc id="footer-light-desc">Terminal status footer: → Thanks for visiting — star a repo or say hi on GitHub. (LIVE · 2026-12-28).</desc>
   <defs>
     <linearGradient id="footer-light-accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#7c3aed" />
@@ -95,7 +95,7 @@
     <circle cx="44" cy="26" r="3.4" fill="#4f46e5" />
     <circle cx="56" cy="26" r="3.4" fill="#0891b2" />
     <text x="72" y="29.5" class="mono" font-size="10.2" font-weight="600" fill="#3f395c">abhi@maharashtra:~  (zsh)</text>
-    <text x="810" y="29.5" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#047857">LIVE · 2026-12-27</text>
+    <text x="810" y="29.5" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#047857">LIVE · 2026-12-28</text>
 
     <text x="26" y="61" class="mono" font-size="12" font-weight="600" fill="#0e7490">$ echo &quot;Innovate today. Launch the studio next.&quot;</text>
     <text x="26" y="83" class="mono" font-size="11.5" font-weight="400" fill="#3f395c">→ Thanks for visiting — star a repo or say hi on GitHub.</text>
